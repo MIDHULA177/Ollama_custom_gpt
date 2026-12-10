@@ -1,0 +1,161 @@
+# PERSONAL PROFILE
+
+Name: Midhula V.  
+Degree: B.Tech Artificial Intelligence and Data Science  
+College: Sri Eshwar College of Engineering, Coimbatore  
+Current Year: Third Year  
+CGPA: 8.59/10  
+
+# ABOUT ME
+
+I am a third-year Artificial Intelligence and Data Science student interested in Artificial Intelligence, Machine Learning, Data Science, Generative AI, and software development.
+
+I enjoy learning through practical implementation, solving coding problems, and developing real-world projects.
+
+# CAREER INTERESTS
+
+My career interests include AI Engineering, Machine Learning, Generative AI, and software development.
+
+I am interested in working at product-based companies and building useful AI-powered applications.
+
+# TECHNICAL SKILLS
+
+## Programming Languages
+- Java
+- Python
+- C
+
+## Web Technologies
+- HTML
+- CSS
+- JavaScript
+
+## Core Computer Science
+- Data Structures and Algorithms (DSA)
+- Object-Oriented Programming (OOP)
+- Database Management Systems (DBMS)
+
+## Artificial Intelligence and Data Science
+- Machine Learning
+- Deep Learning fundamentals
+- Generative AI
+- Large Language Models (LLMs)
+- Retrieval-Augmented Generation (RAG)
+
+## Tools and Technologies
+- GitHub
+- Visual Studio Code (VS Code)
+- Streamlit
+- Flask
+- React
+- MongoDB
+- FastAPI
+
+# PROJECTS
+
+## 1. RepoSense AI – Intelligent Software Repository Analyzer
+
+Type: Individual Machine Learning Project
+
+Description: An intelligent software repository analyzer that analyzes GitHub repositories and identifies potentially risky files.
+
+Features:
+- Bug risk prediction for individual files.
+- Repository health score calculation.
+- Automatic technology stack detection.
+- Setup guide generation.
+- Dependency impact analysis.
+
+Machine Learning Algorithms:
+- Random Forest
+- XGBoost
+- Decision Tree
+- Logistic Regression
+
+Dataset:
+NASA PROMISE Software Defect Dataset.
+
+## 2. Puvi Jal – AI-Based Groundwater Assistant
+
+Type: Agentic AI Internship Project
+
+Description: An AI-powered assistant that provides groundwater-related information and answers questions about groundwater, rainfall, and weather.
+
+Technologies:
+- React
+- Flask
+- MongoDB Atlas
+- Groq API
+- LangChain
+- ChromaDB
+- Random Forest Regressor
+- TF-IDF
+
+Features:
+- Groundwater-related question answering.
+- Rainfall information.
+- Weather information.
+- Retrieval-Augmented Generation (RAG).
+
+## 3. KrishiAI – AI-Based Farming Assistant
+
+Description: An AI-powered agriculture assistance platform designed to support farmers with intelligent recommendations and predictions.
+
+Technologies:
+- Next.js
+- Node.js
+- Express.js
+- Flask
+- TensorFlow
+- Keras
+- MongoDB Atlas
+
+Features:
+- Crop recommendations.
+- Plant disease detection.
+- Soil prediction.
+- Weather information.
+- AI-based farming assistance.
+
+Achievement:
+Second place in the Mini Project Expo.
+
+# INTERNSHIPS
+
+## 1. Agentic AI Intern – Puvi Jal
+
+Worked on an AI-based groundwater assistant involving AI-powered question answering and groundwater-related information.
+
+## 2. MERN Stack Intern – College Management System
+
+Worked on a College Management System using the MERN stack.
+
+Technologies and Concepts:
+- React
+- Node.js
+- Express.js
+- MongoDB
+- REST APIs
+- JWT authentication
+- Role-based access control
+
+# ACHIEVEMENTS
+
+- Second Place – Mini Project Expo for KrishiAI.
+- Finalist – India Innovates 2026 for Smart Waste Management System.
+- Third Place – Codelee.
+- HackerRank: 3-star Python, 2-star C, and 2-star Java.
+- Solved 450+ problems on CodeChef.
+- Solved 1400+ problems on SkillRack.
+- LeetCode maximum rating: 1625.
+- Shortlisted – Bharat Academix CodeQuest 2026.
+
+# CERTIFICATIONS
+
+## NPTEL – Design Thinking: A Primer
+Institution: IIT Madras  
+Achievement: Elite Silver Certification with 85%.
+
+# CAREER GOAL
+
+My goal is to build a career in Artificial Intelligence and related software engineering fields, contribute to meaningful products, and continuously improve my technical and problem-solving skills.
